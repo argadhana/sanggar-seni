@@ -4,12 +4,13 @@ RUN apt-get update && apt-get install -y \
     libpng-dev \
     libzip-dev \
     libpq-dev \
+    libexif-dev \
     git \
     unzip \
     curl \
     nodejs \
     npm \
- && docker-php-ext-install pdo pdo_pgsql gd zip bcmath
+ && docker-php-ext-install pdo pdo_pgsql gd zip bcmath exif
 
 # Install Composer
 COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
