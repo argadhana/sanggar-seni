@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Manual Book Website Sanggar Seni</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 18mm 14mm 18mm 14mm;
+    }
+    :root {
+      --paper: #fcfaf6;
+      --ink: #1f1a16;
+      --muted: #6f6254;
+      --line: #d8c8b5;
+      --accent: #7d3f34;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Georgia", "Times New Roman", serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.65;
+      font-size: 12.5pt;
+    }
+    .page {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 24px 10px 60px;
+    }
+    h1, h2, h3, h4 {
+      font-weight: 700;
+      line-height: 1.2;
+      break-after: avoid-page;
+    }
+    h1 {
+      font-size: 28pt;
+      margin: 0 0 18px;
+      color: var(--accent);
+    }
+    h2 {
+      margin-top: 34px;
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+      font-size: 20pt;
+    }
+    h3 {
+      margin-top: 24px;
+      font-size: 16pt;
+    }
+    p, ul, ol, figure {
+      margin: 0 0 14px;
+    }
+    ul, ol {
+      padding-left: 24px;
+    }
+    li {
+      margin: 3px 0;
+    }
+    code {
+      font-family: "Menlo", "Consolas", monospace;
+      background: #efe6db;
+      padding: 2px 5px;
+      border-radius: 4px;
+      font-size: 0.92em;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      word-break: break-word;
+    }
+    .image-block {
+      margin: 18px 0 22px;
+      padding: 12px;
+      border: 1px solid var(--line);
+      background: #fffdf9;
+      break-inside: avoid;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+      border: 1px solid #e2d7ca;
+    }
+    figcaption {
+      margin-top: 8px;
+      font-size: 10pt;
+      color: var(--muted);
+      text-align: center;
+    }
+    .cover {
+      padding: 28px 24px 36px;
+      border: 1px solid var(--line);
+      background: linear-gradient(180deg, #fffdf9 0%, #f6efe6 100%);
+      margin-bottom: 28px;
+    }
+    .cover p {
+      color: var(--muted);
+      max-width: 760px;
+      font-size: 13pt;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <section class="cover">
+      <h1>Manual Book Website Sanggar Seni</h1>
+      <p>Panduan resmi penggunaan dan pengelolaan website Sanggar Seni, lengkap dengan alur publik, alur admin, screenshot, dan panduan visual untuk kebutuhan operasional maupun training internal.</p>
+    </section>
+    <h1 id="manual-book-website-sanggar-seni">Manual Book Website Sanggar Seni</h1>
+<p>Dokumen ini adalah panduan resmi untuk penggunaan dan pengelolaan website Sanggar Seni. Isi manual mencakup sisi publik, sisi admin/CMS, alur kerja yang disarankan, serta panduan pembuatan dokumentasi visual dan video.</p>
+<h2 id="daftar-isi">Daftar Isi</h2>
+<ol><li><a href="#tujuan-sistem">Tujuan Sistem</a></li><li><a href="#struktur-website">Struktur Website</a></li><li><a href="#akses-dan-kredensial-demo">Akses dan Kredensial Demo</a></li><li><a href="#peta-alur-utama">Peta Alur Utama</a></li><li><a href="#fitur-sisi-publik">Fitur Sisi Publik</a></li><li><a href="#fitur-sisi-admin">Fitur Sisi Admin</a></li><li><a href="#alur-operasional-yang-disarankan">Alur Operasional yang Disarankan</a></li><li><a href="#aset-visual-dokumentasi">Aset Visual Dokumentasi</a></li><li><a href="#storyboard-video-manual">Storyboard Video Manual</a></li><li><a href="#troubleshooting">Troubleshooting</a></li></ol>
+<h2 id="tujuan-sistem">Tujuan Sistem</h2>
+<p>Website ini dirancang untuk:</p>
+<ul><li>menampilkan identitas sanggar seni secara lebih artistik dan terkurasi</li><li>menampilkan karya seni multi-format, bukan hanya karya visual</li><li>mengelola profil seniman, event, jurnal, dan kontak secara terpusat</li><li>menyediakan alur registrasi event yang jelas, termasuk pembayaran dan kuota</li><li>memberi admin CMS yang praktis untuk pengelolaan harian</li></ul>
+<h2 id="struktur-website">Struktur Website</h2>
+<p>Website dibagi menjadi dua area:</p>
+<h3 id="1-area-publik">1. Area publik</h3>
+<ul><li>Beranda</li><li>Galeri</li><li>Detail Karya</li><li>Seniman</li><li>Detail Seniman</li><li>Agenda &amp; Event</li><li>Detail Event</li><li>Registrasi Event</li><li>Jurnal</li><li>Detail Jurnal</li><li>Kontak</li></ul>
+<h3 id="2-area-admincms">2. Area admin/CMS</h3>
+<ul><li>Ringkasan dashboard</li><li>Beranda &amp; Identitas</li><li>Halaman Galeri</li><li>Halaman Seniman</li><li>Halaman Agenda</li><li>Manajemen Karya</li><li>Manajemen Seniman</li><li>Manajemen Event</li><li>Registrasi Event</li><li>Manajemen Jurnal &amp; Berita</li></ul>
+<h2 id="akses-dan-kredensial-demo">Akses dan Kredensial Demo</h2>
+<p>URL penting:</p>
+<ul><li>Publik: <code>http://localhost/</code></li><li>Login admin: <code>http://localhost/admin/login</code></li><li>Dashboard admin: <code>http://localhost/admin/dashboard</code></li></ul>
+<p>Kredensial demo hasil seeder:</p>
+<ul><li>Email: <code>admin@artmajesty.com</code></li><li>Password: <code>password</code></li></ul>
+<h2 id="peta-alur-utama">Peta Alur Utama</h2>
+<h3 id="alur-pengunjung">Alur pengunjung</h3>
+<figure class="image-block"><img src="./assets/diagrams/public-navigation.svg" alt="Peta Navigasi Publik" /><figcaption>Peta Navigasi Publik</figcaption></figure>
+<h3 id="alur-operasional-admin">Alur operasional admin</h3>
+<figure class="image-block"><img src="./assets/diagrams/admin-operations.svg" alt="Peta Operasional Admin" /><figcaption>Peta Operasional Admin</figcaption></figure>
+<h3 id="alur-registrasi-pembayaran-dan-kuota-event">Alur registrasi, pembayaran, dan kuota event</h3>
+<figure class="image-block"><img src="./assets/diagrams/event-registration-flow.svg" alt="Alur Registrasi Event" /><figcaption>Alur Registrasi Event</figcaption></figure>
+<h2 id="fitur-sisi-publik">Fitur Sisi Publik</h2>
+<h3 id="beranda">Beranda</h3>
+<p>Fungsi:</p>
+<ul><li>menampilkan identitas dan tone website</li><li>menampilkan hero utama</li><li>menampilkan curated collection</li><li>menampilkan spotlight karya, seniman, dan event</li></ul>
+<p>Yang dapat diatur dari CMS:</p>
+<ul><li>nama situs</li><li>tagline</li><li>hero title, eyebrow, description</li><li>CTA utama dan CTA sekunder</li><li>spotlight karya</li><li>motion artwork</li><li>highlight artist</li><li>highlight event</li></ul>
+<p>Screenshot:</p>
+<figure class="image-block"><img src="./assets/screenshots/public-home-capture.png" alt="Beranda Publik" /><figcaption>Beranda Publik</figcaption></figure>
+<h3 id="galeri">Galeri</h3>
+<p>Fungsi:</p>
+<ul><li>menampilkan semua karya published</li><li>menampilkan featured entry</li><li>menampilkan grid karya yang lebih editorial</li></ul>
+<p>Yang dapat diatur dari CMS:</p>
+<ul><li>eyebrow halaman galeri</li><li>judul banner galeri</li><li>deskripsi banner galeri</li><li>karya unggulan galeri</li></ul>
+<p>Screenshot:</p>
+<figure class="image-block"><img src="./assets/screenshots/public-gallery-capture.png" alt="Halaman Galeri" /><figcaption>Halaman Galeri</figcaption></figure>
+<h3 id="detail-karya">Detail Karya</h3>
+<p>Sistem karya mendukung format:</p>
+<ul><li>visual</li><li>poetry</li><li>dance</li><li>pantomime</li><li>drama</li><li>music</li><li>audio</li><li>video_performance</li><li>text</li><li>mixed</li></ul>
+<p>Konten yang dapat ditampilkan pada detail karya:</p>
+<ul><li>image</li><li>video URL</li><li>external embed URL</li><li>audio URL</li><li>text content</li><li>excerpt</li><li>metadata karya</li></ul>
+<h3 id="seniman">Seniman</h3>
+<p>Fungsi:</p>
+<ul><li>menampilkan direktori seniman</li><li>menampilkan spotlight seniman</li><li>menampilkan narasi artist page</li></ul>
+<p>Yang dapat diatur dari CMS:</p>
+<ul><li>eyebrow halaman seniman</li><li>judul banner seniman</li><li>deskripsi banner seniman</li><li>spotlight artist khusus halaman seniman</li></ul>
+<p>Screenshot:</p>
+<figure class="image-block"><img src="./assets/screenshots/public-artists-capture.png" alt="Halaman Seniman" /><figcaption>Halaman Seniman</figcaption></figure>
+<h3 id="agenda-event">Agenda &amp; Event</h3>
+<p>Fungsi:</p>
+<ul><li>menampilkan list event mendatang</li><li>menampilkan agenda highlight</li><li>menampilkan harga atau label gratis</li><li>menampilkan sisa slot bila ada kuota</li><li>menampilkan kondisi pendaftaran masih buka atau sudah ditutup</li></ul>
+<p>Yang dapat diatur dari CMS:</p>
+<ul><li>eyebrow halaman agenda</li><li>judul banner agenda</li><li>deskripsi banner agenda</li><li>event highlight khusus halaman agenda</li></ul>
+<p>Screenshot:</p>
+<figure class="image-block"><img src="./assets/screenshots/public-events-capture.png" alt="Halaman Agenda" /><figcaption>Halaman Agenda</figcaption></figure>
+<h3 id="detail-event">Detail Event</h3>
+<p>Detail event menampilkan:</p>
+<ul><li>judul dan tipe event</li><li>tanggal</li><li>venue atau lokasi</li><li>deskripsi</li><li>harga</li><li>instruksi pembayaran</li><li>tujuan pembayaran</li><li>deadline registrasi</li><li>kuota dan sisa slot</li></ul>
+<p>Catatan alur:</p>
+<ul><li>tombol daftar otomatis hilang jika event penuh</li><li>tombol daftar otomatis hilang jika registrasi sudah ditutup</li></ul>
+<h3 id="registrasi-event">Registrasi Event</h3>
+<p>Aturan registrasi:</p>
+<ul><li>event gratis: registrasi tanpa bukti bayar, payment status otomatis <code>verified</code></li><li>event berbayar: bukti pembayaran wajib, payment status awal <code>pending_review</code></li></ul>
+<p>Kuota:</p>
+<ul><li>event berbayar: slot dianggap terpakai saat pembayaran <code>verified</code></li><li>event gratis: slot dihitung dari registrasi valid sesuai aturan sistem</li></ul>
+<h3 id="jurnal">Jurnal</h3>
+<p>Jenis konten:</p>
+<ul><li>Kritik Seni</li><li>Wawancara</li><li>Berita</li></ul>
+<p>Fungsi:</p>
+<ul><li>list artikel</li><li>featured article</li><li>detail artikel</li></ul>
+<h3 id="kontak">Kontak</h3>
+<p>Data yang dapat diatur:</p>
+<ul><li>email</li><li>telepon</li><li>WhatsApp</li><li>alamat</li><li>jam operasional</li><li>link peta</li><li>CTA utama</li></ul>
+<h2 id="fitur-sisi-admin">Fitur Sisi Admin</h2>
+<h3 id="ringkasan-dashboard">Ringkasan Dashboard</h3>
+<p>Dashboard menampilkan:</p>
+<ul><li>statistik karya, seniman, jurnal, event</li><li>statistik registrasi dan pembayaran</li><li>event mendatang</li><li>registrasi terbaru</li><li>panel <code>Perlu Perhatian</code></li><li>panel <code>Aksi Cepat</code></li></ul>
+<p>Fungsi operasional:</p>
+<ul><li>mempersingkat navigasi ke pekerjaan yang paling sering dilakukan</li><li>membantu admin melihat status sistem secara cepat</li></ul>
+<p>Screenshot:</p>
+<figure class="image-block"><img src="./assets/screenshots/admin-dashboard-capture.png" alt="Dashboard Admin" /><figcaption>Dashboard Admin</figcaption></figure>
+<h3 id="pengaturan-halaman">Pengaturan Halaman</h3>
+<p>CMS mendukung pengaturan terpisah untuk:</p>
+<ul><li>Beranda &amp; Identitas</li><li>Halaman Galeri</li><li>Halaman Seniman</li><li>Halaman Agenda</li></ul>
+<p>Manfaat pemisahan:</p>
+<ul><li>spotlight tiap halaman tidak saling menimpa</li><li>copy halaman lebih mudah diatur sesuai konteks</li><li>admin tidak bingung antara pengaturan beranda dan pengaturan halaman dalam</li></ul>
+<p>Screenshot:</p>
+<figure class="image-block"><img src="./assets/screenshots/admin-homepage-capture.png" alt="Pengaturan Beranda" /><figcaption>Pengaturan Beranda</figcaption></figure>
+<figure class="image-block"><img src="./assets/screenshots/admin-gallery-page-capture.png" alt="Pengaturan Halaman Galeri" /><figcaption>Pengaturan Halaman Galeri</figcaption></figure>
+<figure class="image-block"><img src="./assets/screenshots/admin-artist-page-capture.png" alt="Pengaturan Halaman Seniman" /><figcaption>Pengaturan Halaman Seniman</figcaption></figure>
+<figure class="image-block"><img src="./assets/screenshots/admin-event-page-capture.png" alt="Pengaturan Halaman Agenda" /><figcaption>Pengaturan Halaman Agenda</figcaption></figure>
+<h3 id="manajemen-karya">Manajemen Karya</h3>
+<p>Fitur:</p>
+<ul><li>tambah/edit/hapus karya</li><li>search lokal</li><li>filter status</li><li>preview publik</li><li>dukungan karya multi-format</li><li>kategori fleksibel</li><li>medium fleksibel</li></ul>
+<p>Field penting:</p>
+<ul><li>title</li><li>slug</li><li>art form</li><li>medium</li><li>excerpt</li><li>description</li><li>text content</li><li>audio URL</li><li>video URL</li><li>external embed URL</li><li>performance duration</li><li>alt text</li><li>status</li><li>artist</li><li>category</li><li>event terkait</li></ul>
+<p>Screenshot:</p>
+<figure class="image-block"><img src="./assets/screenshots/admin-artworks-capture.png" alt="Manajemen Karya" /><figcaption>Manajemen Karya</figcaption></figure>
+<h3 id="manajemen-seniman">Manajemen Seniman</h3>
+<p>Fitur:</p>
+<ul><li>tambah/edit/hapus seniman</li><li>search lokal</li><li>filter status</li><li>preview publik</li><li>upload foto profil</li><li>upload CV PDF</li></ul>
+<p>Field penting:</p>
+<ul><li>first name</li><li>last name</li><li>slug</li><li>biography</li><li>philosophy</li><li>instagram URL</li><li>website URL</li><li>meta title</li><li>meta description</li><li>status</li></ul>
+<p>Screenshot:</p>
+<figure class="image-block"><img src="./assets/screenshots/admin-artists-capture.png" alt="Manajemen Seniman" /><figcaption>Manajemen Seniman</figcaption></figure>
+<h3 id="manajemen-event">Manajemen Event</h3>
+<p>Fitur:</p>
+<ul><li>tambah/edit/hapus event</li><li>search lokal</li><li>filter status</li><li>preview publik</li><li>pengaturan event gratis/berbayar</li><li>pengaturan instruksi pembayaran</li><li>pengaturan tujuan pembayaran</li><li>pengaturan deadline registrasi</li><li>pengaturan kuota</li></ul>
+<p>Field penting:</p>
+<ul><li>event type</li><li>location type</li><li>start date</li><li>end date</li><li>venue</li><li>address</li><li>map URL</li><li>description</li><li>is paid</li><li>price</li><li>currency</li><li>payment instructions</li><li>payment destination</li><li>registration deadline</li><li>capacity</li></ul>
+<p>Screenshot:</p>
+<figure class="image-block"><img src="./assets/screenshots/admin-events-capture.png" alt="Manajemen Event" /><figcaption>Manajemen Event</figcaption></figure>
+<h3 id="registrasi-event">Registrasi Event</h3>
+<p>Fitur:</p>
+<ul><li>pencarian nama, email, dan telepon pengunjung</li><li>filter status kehadiran</li><li>filter status pembayaran</li><li>update status registrasi</li><li>update status pembayaran</li><li>lihat bukti pembayaran</li></ul>
+<p>Manfaat:</p>
+<ul><li>mempermudah absensi</li><li>mempermudah verifikasi pembayaran</li><li>mempermudah follow-up pendaftar</li></ul>
+<h3 id="jurnal-berita">Jurnal &amp; Berita</h3>
+<p>Fitur:</p>
+<ul><li>tambah/edit/hapus artikel</li><li>search lokal</li><li>filter status</li><li>preview publik</li><li>featured image</li></ul>
+<p>Screenshot:</p>
+<figure class="image-block"><img src="./assets/screenshots/admin-posts-capture.png" alt="Manajemen Jurnal" /><figcaption>Manajemen Jurnal</figcaption></figure>
+<h2 id="alur-operasional-yang-disarankan">Alur Operasional yang Disarankan</h2>
+<h3 id="rutinitas-harian-admin">Rutinitas harian admin</h3>
+<ol><li>Buka <code>Ringkasan</code></li><li>Cek panel <code>Perlu Perhatian</code></li><li>Cek event dan pembayaran yang menunggu review</li><li>Cek draft karya, seniman, atau jurnal</li><li>Update halaman publik bila ada sorotan baru</li></ol>
+<h3 id="saat-menambah-karya-baru">Saat menambah karya baru</h3>
+<ol><li>Buat data seniman bila belum ada</li><li>Tambah karya</li><li>Pilih format karya yang benar</li><li>Isi media pendukung sesuai format</li><li>Simpan draft</li><li>Preview</li><li>Publish</li></ol>
+<h3 id="saat-membuat-event-baru">Saat membuat event baru</h3>
+<ol><li>Isi identitas event</li><li>Tentukan gratis atau berbayar</li><li>Jika berbayar, isi harga dan instruksi pembayaran</li><li>Isi deadline registrasi</li><li>Isi kuota event</li><li>Publish</li><li>Cek halaman agenda publik</li></ol>
+<h3 id="saat-memverifikasi-pembayaran">Saat memverifikasi pembayaran</h3>
+<ol><li>Buka detail event</li><li>Cari pengunjung</li><li>Buka bukti pembayaran</li><li>Ubah payment status menjadi <code>verified</code></li><li>Pastikan kuota ikut terhitung</li></ol>
+<h2 id="aset-visual-dokumentasi">Aset Visual Dokumentasi</h2>
+<p>Screenshot nyata yang sudah tersedia:</p>
+<ul><li><a href="/Users/argadhana/Development/sanggar-seni/artisan-gallery/docs/manual-book/assets/screenshots/public-home-capture.png">public-home-capture.png</a></li><li><a href="/Users/argadhana/Development/sanggar-seni/artisan-gallery/docs/manual-book/assets/screenshots/public-gallery-capture.png">public-gallery-capture.png</a></li><li><a href="/Users/argadhana/Development/sanggar-seni/artisan-gallery/docs/manual-book/assets/screenshots/public-artists-capture.png">public-artists-capture.png</a></li><li><a href="/Users/argadhana/Development/sanggar-seni/artisan-gallery/docs/manual-book/assets/screenshots/public-events-capture.png">public-events-capture.png</a></li></ul>
+<p>Diagram dokumentasi:</p>
+<ul><li><a href="/Users/argadhana/Development/sanggar-seni/artisan-gallery/docs/manual-book/assets/diagrams/public-navigation.svg">public-navigation.svg</a></li><li><a href="/Users/argadhana/Development/sanggar-seni/artisan-gallery/docs/manual-book/assets/diagrams/admin-operations.svg">admin-operations.svg</a></li><li><a href="/Users/argadhana/Development/sanggar-seni/artisan-gallery/docs/manual-book/assets/diagrams/event-registration-flow.svg">event-registration-flow.svg</a></li></ul>
+<h2 id="storyboard-video-manual">Storyboard Video Manual</h2>
+<p>Panduan rekaman video tersedia di:</p>
+<ul><li><a href="/Users/argadhana/Development/sanggar-seni/artisan-gallery/docs/manual-book/VIDEO-STORYBOARD.md">docs/manual-book/VIDEO-STORYBOARD.md</a></li></ul>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<h3 id="konten-tidak-muncul-di-publik">Konten tidak muncul di publik</h3>
+<p>Periksa:</p>
+<ul><li>status harus <code>published</code></li><li>slug valid</li><li>relasi artist/category/event valid</li></ul>
+<h3 id="event-tidak-bisa-didaftarkan">Event tidak bisa didaftarkan</h3>
+<p>Periksa:</p>
+<ul><li>event masih <code>published</code></li><li>event belum lewat deadline registrasi</li><li>event belum penuh</li></ul>
+<h3 id="event-berbayar-gagal-submit">Event berbayar gagal submit</h3>
+<p>Periksa:</p>
+<ul><li>bukti pembayaran sudah diupload</li><li>file berupa image</li></ul>
+<h3 id="spotlight-halaman-tidak-berubah">Spotlight halaman tidak berubah</h3>
+<p>Periksa:</p>
+<ul><li>spotlight dipilih pada halaman CMS yang benar</li><li>item yang dipilih berstatus <code>published</code></li></ul>
+<h2 id="penutup">Penutup</h2>
+<p>Manual ini dapat dipakai sebagai:</p>
+<ul><li>buku panduan internal admin</li><li>materi training operator</li><li>dasar pembuatan PDF handbook</li><li>dasar pembuatan video tutorial</li></ul>
+  </div>
+</body>
+</html>

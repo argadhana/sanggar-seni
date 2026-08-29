@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <rect width="1440" height="900" fill="#0f1117"/>
+  <rect x="72" y="72" width="1296" height="756" rx="32" fill="#171b23" stroke="#2d3340"/>
+  <text x="120" y="170" fill="#8f98aa" font-size="28" font-family="Arial, sans-serif">Manual Book Placeholder</text>
+  <text x="120" y="250" fill="#ffffff" font-size="64" font-family="Georgia, serif">Screenshot Dashboard Admin</text>
+  <text x="120" y="320" fill="#9ea7ba" font-size="28" font-family="Arial, sans-serif">Ganti file ini dengan capture final halaman dashboard.</text>
+</svg>

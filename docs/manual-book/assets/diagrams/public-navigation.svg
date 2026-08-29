@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760">
+  <rect width="1400" height="760" fill="#f7f1e8"/>
+  <text x="70" y="80" fill="#2c241d" font-size="34" font-family="Georgia, serif">Alur Navigasi Publik</text>
+  <text x="70" y="118" fill="#7a6a58" font-size="18" font-family="Arial, sans-serif">Pengunjung dapat masuk dari beranda lalu berpindah ke galeri, seniman, agenda, jurnal, atau kontak.</text>
+
+  <rect x="70" y="180" width="220" height="92" rx="22" fill="#1f1a16"/>
+  <text x="180" y="235" text-anchor="middle" fill="#ffffff" font-size="30" font-family="Georgia, serif">Beranda</text>
+
+  <rect x="360" y="120" width="220" height="92" rx="22" fill="#fffdf9" stroke="#cfbfad"/>
+  <text x="470" y="175" text-anchor="middle" fill="#2c241d" font-size="28" font-family="Georgia, serif">Galeri</text>
+
+  <rect x="360" y="245" width="220" height="92" rx="22" fill="#fffdf9" stroke="#cfbfad"/>
+  <text x="470" y="300" text-anchor="middle" fill="#2c241d" font-size="28" font-family="Georgia, serif">Seniman</text>
+
+  <rect x="360" y="370" width="220" height="92" rx="22" fill="#fffdf9" stroke="#cfbfad"/>
+  <text x="470" y="425" text-anchor="middle" fill="#2c241d" font-size="28" font-family="Georgia, serif">Agenda</text>
+
+  <rect x="360" y="495" width="220" height="92" rx="22" fill="#fffdf9" stroke="#cfbfad"/>
+  <text x="470" y="550" text-anchor="middle" fill="#2c241d" font-size="28" font-family="Georgia, serif">Jurnal</text>
+
+  <rect x="360" y="620" width="220" height="92" rx="22" fill="#fffdf9" stroke="#cfbfad"/>
+  <text x="470" y="675" text-anchor="middle" fill="#2c241d" font-size="28" font-family="Georgia, serif">Kontak</text>
+
+  <rect x="700" y="120" width="250" height="92" rx="22" fill="#e7d7c5"/>
+  <text x="825" y="175" text-anchor="middle" fill="#2c241d" font-size="26" font-family="Georgia, serif">Detail Karya</text>
+
+  <rect x="700" y="245" width="250" height="92" rx="22" fill="#e7d7c5"/>
+  <text x="825" y="300" text-anchor="middle" fill="#2c241d" font-size="26" font-family="Georgia, serif">Profil Seniman</text>
+
+  <rect x="700" y="370" width="250" height="92" rx="22" fill="#e7d7c5"/>
+  <text x="825" y="425" text-anchor="middle" fill="#2c241d" font-size="26" font-family="Georgia, serif">Detail Event</text>
+
+  <rect x="1030" y="370" width="250" height="92" rx="22" fill="#1f1a16"/>
+  <text x="1155" y="425" text-anchor="middle" fill="#ffffff" font-size="24" font-family="Georgia, serif">Registrasi Event</text>
+
+  <line x1="290" y1="226" x2="360" y2="166" stroke="#a99278" stroke-width="4"/>
+  <line x1="290" y1="226" x2="360" y2="291" stroke="#a99278" stroke-width="4"/>
+  <line x1="290" y1="226" x2="360" y2="416" stroke="#a99278" stroke-width="4"/>
+  <line x1="290" y1="226" x2="360" y2="541" stroke="#a99278" stroke-width="4"/>
+  <line x1="290" y1="226" x2="360" y2="666" stroke="#a99278" stroke-width="4"/>
+
+  <line x1="580" y1="166" x2="700" y2="166" stroke="#a99278" stroke-width="4"/>
+  <line x1="580" y1="291" x2="700" y2="291" stroke="#a99278" stroke-width="4"/>
+  <line x1="580" y1="416" x2="700" y2="416" stroke="#a99278" stroke-width="4"/>
+  <line x1="950" y1="416" x2="1030" y2="416" stroke="#a99278" stroke-width="4"/>
+</svg>

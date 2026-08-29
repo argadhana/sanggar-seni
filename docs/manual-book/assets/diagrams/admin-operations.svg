@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="860" viewBox="0 0 1400 860">
+  <rect width="1400" height="860" fill="#10141d"/>
+  <text x="70" y="80" fill="#ffffff" font-size="34" font-family="Georgia, serif">Peta Operasional Admin</text>
+  <text x="70" y="118" fill="#95a0b5" font-size="18" font-family="Arial, sans-serif">Alur kerja yang paling disarankan untuk operator website dimulai dari dashboard lalu bercabang ke pengaturan halaman dan konten inti.</text>
+
+  <rect x="70" y="180" width="280" height="100" rx="22" fill="#e11d48"/>
+  <text x="210" y="238" text-anchor="middle" fill="#ffffff" font-size="30" font-family="Georgia, serif">Ringkasan</text>
+
+  <rect x="430" y="100" width="300" height="100" rx="22" fill="#1a2230" stroke="#344055"/>
+  <text x="580" y="160" text-anchor="middle" fill="#ffffff" font-size="28" font-family="Georgia, serif">Beranda &amp; Identitas</text>
+
+  <rect x="430" y="230" width="300" height="100" rx="22" fill="#1a2230" stroke="#344055"/>
+  <text x="580" y="290" text-anchor="middle" fill="#ffffff" font-size="28" font-family="Georgia, serif">Halaman Galeri</text>
+
+  <rect x="430" y="360" width="300" height="100" rx="22" fill="#1a2230" stroke="#344055"/>
+  <text x="580" y="420" text-anchor="middle" fill="#ffffff" font-size="28" font-family="Georgia, serif">Halaman Seniman</text>
+
+  <rect x="430" y="490" width="300" height="100" rx="22" fill="#1a2230" stroke="#344055"/>
+  <text x="580" y="550" text-anchor="middle" fill="#ffffff" font-size="28" font-family="Georgia, serif">Halaman Agenda</text>
+
+  <rect x="850" y="100" width="300" height="100" rx="22" fill="#151b26" stroke="#344055"/>
+  <text x="1000" y="160" text-anchor="middle" fill="#ffffff" font-size="28" font-family="Georgia, serif">Galeri Karya</text>
+
+  <rect x="850" y="230" width="300" height="100" rx="22" fill="#151b26" stroke="#344055"/>
+  <text x="1000" y="290" text-anchor="middle" fill="#ffffff" font-size="28" font-family="Georgia, serif">Data Seniman</text>
+
+  <rect x="850" y="360" width="300" height="100" rx="22" fill="#151b26" stroke="#344055"/>
+  <text x="1000" y="420" text-anchor="middle" fill="#ffffff" font-size="28" font-family="Georgia, serif">Event &amp; Registrasi</text>
+
+  <rect x="850" y="490" width="300" height="100" rx="22" fill="#151b26" stroke="#344055"/>
+  <text x="1000" y="550" text-anchor="middle" fill="#ffffff" font-size="28" font-family="Georgia, serif">Jurnal &amp; Berita</text>
+
+  <rect x="850" y="650" width="300" height="120" rx="22" fill="#13231f" stroke="#2b5b52"/>
+  <text x="1000" y="705" text-anchor="middle" fill="#d5fff1" font-size="28" font-family="Georgia, serif">Preview Publik</text>
+  <text x="1000" y="742" text-anchor="middle" fill="#9fd9c8" font-size="18" font-family="Arial, sans-serif">Langkah akhir sebelum konten dianggap selesai</text>
+
+  <line x1="350" y1="230" x2="430" y2="150" stroke="#c65574" stroke-width="4"/>
+  <line x1="350" y1="230" x2="430" y2="280" stroke="#c65574" stroke-width="4"/>
+  <line x1="350" y1="230" x2="430" y2="410" stroke="#c65574" stroke-width="4"/>
+  <line x1="350" y1="230" x2="430" y2="540" stroke="#c65574" stroke-width="4"/>
+  <line x1="350" y1="230" x2="850" y2="150" stroke="#c65574" stroke-width="4"/>
+  <line x1="350" y1="230" x2="850" y2="280" stroke="#c65574" stroke-width="4"/>
+  <line x1="350" y1="230" x2="850" y2="410" stroke="#c65574" stroke-width="4"/>
+  <line x1="350" y1="230" x2="850" y2="540" stroke="#c65574" stroke-width="4"/>
+
+  <line x1="1000" y1="590" x2="1000" y2="650" stroke="#4d746d" stroke-width="4"/>
+</svg>

@@ -1,0 +1,131 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: ./deploy/docker/production.Dockerfile
+    image: artisan-gallery-app:production
+    pull_policy: never
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "127.0.0.1:${APP_PORT:-8080}:8000"
+    volumes:
+      - app-storage:/var/www/html/storage
+      - app-bootstrap-cache:/var/www/html/bootstrap/cache
+    depends_on:
+      pgsql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    networks:
+      - internal
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://127.0.0.1:8000/up || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+
+  queue:
+    build:
+      context: .
+      dockerfile: ./deploy/docker/production.Dockerfile
+    image: artisan-gallery-app:production
+    pull_policy: never
+    restart: unless-stopped
+    env_file:
+      - .env
+    command: ["php", "artisan", "queue:work", "--sleep=3", "--tries=3", "--timeout=120", "--max-time=3600"]
+    volumes:
+      - app-storage:/var/www/html/storage
+      - app-bootstrap-cache:/var/www/html/bootstrap/cache
+    depends_on:
+      pgsql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    networks:
+      - internal
+
+  scheduler:
+    build:
+      context: .
+      dockerfile: ./deploy/docker/production.Dockerfile
+    image: artisan-gallery-app:production
+    pull_policy: never
+    restart: unless-stopped
+    env_file:
+      - .env
+    command:
+      - /bin/sh
+      - -lc
+      - while true; do php artisan schedule:run --no-interaction -v; sleep 60; done
+    volumes:
+      - app-storage:/var/www/html/storage
+      - app-bootstrap-cache:/var/www/html/bootstrap/cache
+    depends_on:
+      pgsql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    networks:
+      - internal
+
+  pgsql:
+    image: postgres:18-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: "${DB_DATABASE}"
+      POSTGRES_USER: "${DB_USERNAME}"
+      POSTGRES_PASSWORD: "${DB_PASSWORD}"
+      PGPASSWORD: "${DB_PASSWORD}"
+    volumes:
+      - pgsql-data:/var/lib/postgresql/data
+    networks:
+      - internal
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -q -d ${DB_DATABASE} -U ${DB_USERNAME}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:alpine
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redis-data:/data
+    networks:
+      - internal
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  wa-gateway:
+    image: mimamch/wa-gateway:latest
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      KEY: "${WA_GATEWAY_KEY:-}"
+      WEBHOOK_BASE_URL: "${WA_GATEWAY_WEBHOOK_BASE_URL:-}"
+    ports:
+      - "127.0.0.1:${WA_GATEWAY_PORT:-5001}:5001"
+    volumes:
+      - ./docker/wa-gateway/wa_credentials:/app/wa_credentials
+      - ./docker/wa-gateway/media:/app/media
+    networks:
+      - internal
+
+networks:
+  internal:
+    driver: bridge
+
+volumes:
+  pgsql-data:
+  redis-data:
+  app-storage:
+  app-bootstrap-cache:

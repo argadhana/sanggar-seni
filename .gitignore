@@ -1,0 +1,66 @@
+*.log
+.DS_Store
+.env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+/.fleet
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+/auth.json
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+Homestead.json
+Homestead.yaml
+Thumbs.db
+
+# Node/Yarn/npm logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Caches
+.sass-cache/
+.cache/
+
+# Local composer binary
+composer.phar
+
+# Coverage reports
+coverage/
+coverage.xml
+clover.xml
+
+# NYC
+.nyc_output/
+
+# Vagrant
+.vagrant/
+
+# Local environment files
+.env.local
+.env.*.local
+
+# Project-specific suggestions (commented). Review and uncomment any you want to enable.
+# Ignore documentation not required for runtime
+#/docs/
+# Ignore deployment helpers if you don't deploy from this repo
+#/deploy/
+# Ignore local Docker configs if deployments are managed elsewhere
+#/docker/
+# Ignore compose files (uncomment if not used in deployment)
+#docker-compose*.yml
+# Ignore GitHub workflows or CI configs (if managed externally)
+#/.github/
+# Ignore optional example or local-only scripts
+#/scripts/local/

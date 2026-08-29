@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760">
+  <rect width="1400" height="760" fill="#f4eee6"/>
+  <text x="70" y="80" fill="#2c241d" font-size="34" font-family="Georgia, serif">Alur Registrasi Event, Pembayaran, dan Kuota</text>
+  <text x="70" y="118" fill="#7a6a58" font-size="18" font-family="Arial, sans-serif">Diagram ini menjelaskan bagaimana sistem memperlakukan event gratis, event berbayar, payment status, dan kuota.</text>
+
+  <rect x="70" y="220" width="200" height="90" rx="22" fill="#1f1a16"/>
+  <text x="170" y="275" text-anchor="middle" fill="#ffffff" font-size="28" font-family="Georgia, serif">User Daftar</text>
+
+  <rect x="340" y="220" width="200" height="90" rx="22" fill="#fffdf9" stroke="#cfbfad"/>
+  <text x="440" y="275" text-anchor="middle" fill="#2c241d" font-size="26" font-family="Georgia, serif">Cek Event</text>
+
+  <rect x="620" y="130" width="240" height="90" rx="22" fill="#e7d7c5"/>
+  <text x="740" y="185" text-anchor="middle" fill="#2c241d" font-size="24" font-family="Georgia, serif">Gratis</text>
+
+  <rect x="620" y="320" width="240" height="90" rx="22" fill="#e7d7c5"/>
+  <text x="740" y="375" text-anchor="middle" fill="#2c241d" font-size="24" font-family="Georgia, serif">Berbayar</text>
+
+  <rect x="940" y="130" width="260" height="90" rx="22" fill="#dff4e8" stroke="#96bfa6"/>
+  <text x="1070" y="185" text-anchor="middle" fill="#21422e" font-size="24" font-family="Georgia, serif">Payment Verified</text>
+
+  <rect x="940" y="320" width="260" height="90" rx="22" fill="#fff0da" stroke="#d9b37f"/>
+  <text x="1070" y="375" text-anchor="middle" fill="#6b4d21" font-size="24" font-family="Georgia, serif">Pending Review</text>
+
+  <rect x="940" y="520" width="300" height="100" rx="22" fill="#1f1a16"/>
+  <text x="1090" y="575" text-anchor="middle" fill="#ffffff" font-size="28" font-family="Georgia, serif">Kuota Dihitung</text>
+
+  <text x="1070" y="610" text-anchor="middle" fill="#d4ccc2" font-size="18" font-family="Arial, sans-serif">Slot berkurang saat registrasi valid</text>
+
+  <line x1="270" y1="265" x2="340" y2="265" stroke="#a99278" stroke-width="4"/>
+  <line x1="540" y1="250" x2="620" y2="175" stroke="#a99278" stroke-width="4"/>
+  <line x1="540" y1="280" x2="620" y2="365" stroke="#a99278" stroke-width="4"/>
+  <line x1="860" y1="175" x2="940" y2="175" stroke="#7ead91" stroke-width="4"/>
+  <line x1="860" y1="365" x2="940" y2="365" stroke="#d0a36a" stroke-width="4"/>
+  <line x1="1070" y1="220" x2="1070" y2="520" stroke="#7ead91" stroke-width="4"/>
+  <line x1="1070" y1="410" x2="1070" y2="520" stroke="#d0a36a" stroke-width="4"/>
+
+  <text x="708" y="102" fill="#6b5a46" font-size="18" font-family="Arial, sans-serif">Jika event gratis</text>
+  <text x="688" y="455" fill="#6b5a46" font-size="18" font-family="Arial, sans-serif">Jika event berbayar, bukti bayar wajib</text>
+</svg>
