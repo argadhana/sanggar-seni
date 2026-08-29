@@ -57,3 +57,38 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+## Deployment (Railway)
+
+This project includes a `Dockerfile` to run the Laravel app on platforms that support container deployment (Railway, Fly.io, Render, etc.).
+
+Quick steps to push and deploy on Railway:
+
+1. Commit and push your changes to the `main` branch:
+
+```bash
+git add .
+git commit -m "Add Dockerfile, Supabase storage, CI config"
+git push origin main
+```
+
+2. On Railway, create a new project and choose "Deploy from GitHub". Connect the `argadhana/sanggar-seni` repository and select the `main` branch.
+
+3. In Railway Project Settings → Variables, add the environment variables (secrets):
+
+- `APP_KEY` (generate locally with `php artisan key:generate --show`)
+- `APP_URL` (your Railway URL)
+- Postgres: `DB_CONNECTION`, `DB_HOST`, `DB_PORT`, `DB_DATABASE`, `DB_USERNAME`, `DB_PASSWORD`
+- Supabase storage: `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY`, `SUPABASE_SECRET_KEY`, `SUPABASE_BUCKET`, `SUPABASE_STORAGE_URL`
+- `FILESYSTEM_DISK=supabase`
+
+4. (Optional) Set a Release Command in Railway to run migrations automatically after deploy:
+
+```
+php artisan migrate --force
+```
+
+5. Deploy and monitor logs on Railway. The container uses the `PORT` provided by Railway.
+
+Security note: keep `SUPABASE_SECRET_KEY` and DB credentials secret. Rotate any keys exposed here.
+

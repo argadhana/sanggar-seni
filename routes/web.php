@@ -590,7 +590,8 @@ Route::post('/events/{slug}/register', function (\Illuminate\Http\Request $reque
 
     $paymentProofPath = null;
     if ($request->hasFile('payment_proof')) {
-        $paymentProofPath = $request->file('payment_proof')->store('payment_proofs', 'public');
+        $disk = config('filesystems.default');
+        $paymentProofPath = $request->file('payment_proof')->store('payment_proofs', $disk);
     }
 
     $registration = \App\Models\EventRegistration::create([

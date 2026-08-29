@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: artisan-gallery
+    repo: argadhana/sanggar-seni
+    branch: main
+    plan: free
+    region: oregon
+    buildCommand: |
+      composer install --no-interaction --prefer-dist --optimize-autoloader
+      if [ -f package.json ]; then npm ci && npm run build --if-present; fi
+    startCommand: php artisan serve --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: APP_ENV
+        value: production
+    postDeployCommand: php artisan migrate --force

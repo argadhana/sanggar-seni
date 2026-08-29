@@ -1,0 +1,56 @@
+name: CI / Build / Migrate
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  build-and-migrate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.1'
+          extensions: mbstring, pdo, pdo_pgsql, bcmath, pcntl, gd
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+
+      - name: Create .env from secrets
+        run: |
+          cat > .env <<'EOF'
+          APP_ENV=production
+          APP_KEY=${{ secrets.APP_KEY }}
+          APP_URL=${{ secrets.APP_URL }}
+          DB_CONNECTION=pgsql
+          DB_HOST=${{ secrets.DB_HOST }}
+          DB_PORT=${{ secrets.DB_PORT }}
+          DB_DATABASE=${{ secrets.DB_DATABASE }}
+          DB_USERNAME=${{ secrets.DB_USERNAME }}
+          DB_PASSWORD=${{ secrets.DB_PASSWORD }}
+          CACHE_DRIVER=file
+          QUEUE_CONNECTION=sync
+          FILESYSTEM_DRIVER=public
+          EOF
+
+      - name: Install Composer dependencies
+        run: composer install --no-interaction --prefer-dist --optimize-autoloader
+
+      - name: Install Node dependencies and build assets
+        run: |
+          if [ -f package.json ]; then
+            npm ci
+            npm run build --if-present
+          fi
+
+      - name: Run migrations
+        env:
+          APP_ENV: production
+        run: php artisan migrate --force
